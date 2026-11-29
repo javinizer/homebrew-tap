@@ -19,7 +19,7 @@
 cask "javinizer-app" do
   desc "JAV metadata scraper and organizer — desktop app"
   homepage "https://github.com/javinizer/javinizer-go"
-  version "1.6.6"
+  version "1.6.7"
   license "MIT"
 
   livecheck do
@@ -27,8 +27,8 @@ cask "javinizer-app" do
     strategy :github_latest
   end
 
-  url "https://github.com/javinizer/javinizer-go/releases/download/v1.6.6/javinizer-desktop-macos-universal.zip"
-  sha256 "0bc46f7877f276d2113aef90e485fed3a7f0dbd835fc7d88bd9ff7653ad9cb8c"
+  url "https://github.com/javinizer/javinizer-go/releases/download/v1.6.7/javinizer-desktop-macos-universal.zip"
+  sha256 "1692b455b5dda9314695dc91641aee11c38d0316fef9594b98293da0fe0802ca"
 
   app "Javinizer.app"
 
