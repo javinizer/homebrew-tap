@@ -11,7 +11,7 @@
 class Javinizer < Formula
   desc "JAV metadata scraper and organizer"
   homepage "https://github.com/javinizer/javinizer-go"
-  version "1.8.2"
+  version "1.8.3"
   license "MIT"
 
   livecheck do
@@ -20,18 +20,18 @@ class Javinizer < Formula
   end
 
   on_macos do
-    url "https://github.com/javinizer/javinizer-go/releases/download/v1.8.2/javinizer-darwin-universal"
-    sha256 "a990bc7f572251e12e64e9518014950935071cd94b1f0174e74a9707552581cc"
+    url "https://github.com/javinizer/javinizer-go/releases/download/v1.8.3/javinizer-darwin-universal"
+    sha256 "29675df46513849059f7e1ea27e3e7c29dc2ceef3042e3a1eb09401a129e48bd"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/javinizer/javinizer-go/releases/download/v1.8.2/javinizer-linux-arm64"
-      sha256 "1c915c8c9ca5220384516000565be6533923d1e34c7d35dbcca600befe0b3a7b"
+      url "https://github.com/javinizer/javinizer-go/releases/download/v1.8.3/javinizer-linux-arm64"
+      sha256 "8ba5f8767ea6c3a9f4bf5718014464e5ff690fbf365ff3f2ec2392b8226467f1"
     end
     on_intel do
-      url "https://github.com/javinizer/javinizer-go/releases/download/v1.8.2/javinizer-linux-amd64"
-      sha256 "c09ca62e123383d3b71c427e68714f233a0892c9f02f0636e5c561ab37e2e4e9"
+      url "https://github.com/javinizer/javinizer-go/releases/download/v1.8.3/javinizer-linux-amd64"
+      sha256 "9584ecff94a64fc0316fd5361aadb43b265dd859b1c744d2e83a25326725accf"
     end
   end
 
